@@ -13,7 +13,7 @@ tries=15
 until check_connection; do
 	if [ "$tries" -lt 1 ]; then
 		echo "No internet?"
-		return
+		exit
 	fi
 	sleep 1
 	tries=$((tries - 1))
