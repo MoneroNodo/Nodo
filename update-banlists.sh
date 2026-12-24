@@ -1,6 +1,8 @@
 #!/bin/bash
 
 tries=15
+. /home/nodo/common.sh
+
 until check_connection; do
 	if [ "$tries" -lt 1 ]; then
 		echo "No internet?"
@@ -9,9 +11,6 @@ until check_connection; do
 	sleep 1
 	tries=$((tries-1))
 done
-
-. "$_cwd"/home/nodo/common.sh
-
 
 cd /media/monero/ || exit 1
 

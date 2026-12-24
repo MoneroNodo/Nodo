@@ -7,7 +7,7 @@ if [ "$UPD" = "FALSE" ] && [ "$1" = "" ]; then
 	exit 0
 fi
 
-. "$_cwd"/home/nodo/common.sh
+. /home/nodo/common.sh
 
 tries=15
 until check_connection; do
